@@ -1,6 +1,6 @@
 import Manage from "./pages/Manage"
 import Auth from "./pages/Auth"
-import { isAuthenticated } from "./auth"
+import { isAuthenticated, getCurrentUser } from "./auth"
 
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom"
  
